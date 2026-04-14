@@ -58,13 +58,6 @@
 
 ---
 
-### 🔥 Top Languages
-
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshatkanodia&layout=compact&theme=tokyonight" />
-</p>
-
----
 
 ### 🔗 Connect With Me
 
@@ -76,4 +69,4 @@
 ---
 
 ### ⚡ Fun Fact
-Handled **2800+ incidents & 70+ service requests** with 100% SLA compliance 😎
+I can spot a sophisticated phishing attack from a mile away, but I'll still occasionally spend an hour looking for a missing semicolon in my JavaScript. 😅
